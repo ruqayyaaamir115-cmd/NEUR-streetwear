@@ -1,0 +1,6 @@
+{
+  "name": "NEUR. Streetwear",
+  "description": "A premium minimalist fashion brand for the modern youth. Featuring trendy streetwear, minimalist aesthetic, and interactive lookbooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
